@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="description" content="Lesia Biloshytska — product & design leader. A career portfolio built like the two worlds I work in: print (CMYK) and screen (RGB). Read on screen or export to A4 PDF." />
-<title>Lesia Biloshytska — Career Portfolio (CMYK / RGB)</title>
+<meta name="description" content="Lesia Biloshytska, service and product design lead. A career portfolio built like the two worlds I work in: print (CMYK) and screen (RGB). Read on screen or export to A4 PDF." />
+<title>Lesia Biloshytska · Career Portfolio (CMYK / RGB)</title>
 <style>
   /* ============================================================
      CMYK / RGB — Lesia Biloshytska career portfolio
@@ -143,7 +143,7 @@
   .sheet-inner p{ margin:0 0 .9rem; font-size:1.0625rem; }
   .sheet-inner ul{ margin:0 0 .9rem 0; padding-left:0; list-style:none; }
   .sheet-inner li{ font-size:1.0625rem; margin:0 0 .75rem; padding-left:1.4rem; position:relative; }
-  .sheet-inner li::before{ content:"—"; position:absolute; left:0; color:var(--muted); }
+  .sheet-inner li::before{ content:"•"; position:absolute; left:0; color:var(--muted); }
   .sheet-inner a{ color:#0b40b8; }
   .reader-photo{
     width:120px; height:120px; border-radius:50%; overflow:hidden;
@@ -276,7 +276,7 @@
     .page p{ font-size:11.5pt; margin:0 0 9pt; max-width:60ch; }
     .page ul{ list-style:none; margin:6pt 0; padding:0; }
     .page li{ font-size:11.5pt; margin-bottom:8pt; padding-left:16pt; position:relative; max-width:60ch; }
-    .page li::before{ content:"—"; position:absolute; left:0; }
+    .page li::before{ content:"•"; position:absolute; left:0; }
     .page .p-code{ margin-top:14pt; font-family:"Courier New",monospace; font-size:12pt; letter-spacing:.1em; }
     .page .body{ margin-top:auto; }
     .page .p-photo{ width:34mm; height:34mm; border-radius:50%; overflow:hidden; display:block; margin-bottom:8mm; }
@@ -300,15 +300,15 @@
   <header class="topbar">
     <div>
       <h1 class="brand">Lesia Biloshytska</h1>
-      <p class="role">Product design &amp; service design lead — research, strategy, delivery, team leadership</p>
-      <p class="tagline">CMYK / RGB — a portfolio built like the two worlds I work in: print and screen. Read on screen, or export the whole thing to A4.</p>
+      <p class="role">Service and product design lead · customer journeys, change and adoption, AI enablement</p>
+      <p class="tagline">CMYK / RGB. A portfolio built like the two worlds I work in, print and screen. Read it on screen or download it as A4.</p>
     </div>
     <div class="spacer"></div>
     <a class="btn" id="exportBtn" href="LesiaBilo_folio-2026.pdf" download="LesiaBilo_folio-2026.pdf" aria-label="Download the A4 PDF portfolio (opens single-page, fit-height)">Download A4 PDF ↧</a>
   </header>
 
   <main id="main">
-    <p class="hint">Select any rectangle to read it — each one is an A4 page. Works with mouse or keyboard.</p>
+    <p class="hint">Click any rectangle to read it. Each one is an A4 page, works with mouse or keyboard.</p>
     <ul class="grid" id="grid" aria-label="Portfolio sections"></ul>
   </main>
 
@@ -355,113 +355,124 @@ const CARDS = [
     color:"#F5A04A", dark:true,
     num:"01", kicker:"Who I am",
     title:"I delivered a national textbook at 20.",
-    sub:"And I've been quietly owning the whole thing ever since.",
+    sub:"And since then I always own the whole thing, from first idea to finished product.",
     cmyk:"C0 M40 Y70 K0", rgb:"R245 G160 B74",
     photo:"lesia.png", photoAlt:"Lesia Biloshytska, smiling in an office",
-    body:`<p>I'm a product design lead who also does the product-manager work — research, strategy, design and delivery, start to finish. Not just the screens.</p>
-          <p>25 years across print and digital. Born in Kyiv, raised in a print house, worked across London and Europe, now Product Design Lead at McKinsey.</p>`
+    body:`<p>I'm a product and service design lead who also does the product manager work. Research, strategy, design and delivery, start to finish. The screens are maybe 20% of it.</p>
+          <p>26 years across print and digital. Born in Kyiv, raised in a print house, worked in London and across Europe. Most recently Product Design Lead at McKinsey (2019–2026), where my last projects were service and system design: how teams, policies and old systems really work together.</p>`
   },
   {
     color:"#2A5BFF",
     num:"02", kicker:"What I do",
     title:"I make complicated things make sense.",
-    sub:"For the people who use them — and the teams who build them.",
+    sub:"For the people who use them, and for the teams who build them.",
     cmyk:"C83 M64 Y0 K0", rgb:"R42 G91 B255",
-    body:`<p>I walk in where a product, service, workflow or brand is a mess, do the UX research to find what people <i>actually</i> need, and own it from first research to finished product.</p>
-          <p>My strength is translation: I speak "client" and I speak "engineer," and I turn one into the other without losing what matters.</p>`
+    body:`<p>Ever been on a project where everybody is busy and nothing moves? That's usually where I come in. I look at the whole service, the product, the workflow and the people behind it, do the research to find what people really need, and own it until it's live and used.</p>
+          <p>My strength is translation. I speak "client" and I speak "engineer", and I turn one into the other without losing what matters.</p>`
   },
   {
     color:"#CE2A2A",
     num:"03", kicker:"Point of view",
     title:"I was a PM before the title existed.",
-    sub:"No coordinators, no safety net. I always delivered on time.",
+    sub:"No coordinators, no safety net. And I always delivered on time.",
     cmyk:"C12 M92 Y88 K2", rgb:"R206 G42 B42",
-    body:`<p>For most of my career it was just me and the client — and later me, the client, and the dev team. I planned it, designed it, and managed everyone's expectations in both directions.</p>
-          <p>What that taught me: <b>no amount of tools fixes how people behave or how motivated they are.</b> That takes a human approach. Better processes and operations are the by-product of doing the research honestly.</p>
-          <p>Quietly, over the years: <b>20+ people hired, 15+ mentored, teams up to 15</b> — across London, Sydney, New York, Shanghai, Prague and more. I just never called it "management."</p>`
+    body:`<p>For most of my career it was just me and the client. Later me, the client and the dev team. I planned it, designed it, and managed everybody's expectations in both directions.</p>
+          <p>What it taught me: <b>no tool fixes how people behave or how motivated they are.</b> That takes a human approach. Better processes come as a by-product when you do the research honestly.</p>
+          <p>Over the years I led <b>teams up to 12</b> and owned hiring, onboarding, coaching, reviews and bonuses. I managed <b>5 external agencies</b>, and worked with teams in Prague, London and Asia-Pacific. I just never called it "management".</p>`
   },
   {
     color:"#08C6A2", dark:true,
     num:"04", kicker:"By the numbers",
-    title:"Proof, not adjectives.",
-    sub:"25 years of measurable change, at a glance.",
+    title:"Numbers, because anybody can write “passionate”.",
+    sub:"26 years of change you can measure.",
     cmyk:"C70 M0 Y40 K0", rgb:"R8 G198 B162",
     body:`<ul>
-            <li><b>−80%</b> unapproved software installs after I redesigned the approval flow (McKinsey).</li>
-            <li><b>−20–25%</b> time-to-market leading a cross-functional team of <b>15</b> (Codewell).</li>
-            <li><b>−20%</b> production time &amp; <b>−30–35%</b> brand inconsistencies by setting global brand rules (Hudson).</li>
-            <li><b>+30–35%</b> platform adoption for Lenovo, Philips &amp; IBM work (Fox Hunter).</li>
-            <li><b>9 months</b> to ship a national textbook — at 20.</li>
-            <li><b>20+</b> hired · <b>15+</b> mentored · teams up to <b>15</b> · <b>10</b> cities.</li>
+            <li><b>−80%</b> unapproved software installs, after we turned a closed process into a managed catalogue for tens of thousands of people (McKinsey).</li>
+            <li><b>1 week → 3 days</b> to reach the right expert, across 20+ global teams (McKinsey).</li>
+            <li><b>~200 pain points → 4 problem areas</b> that became the roadmap stakeholders agreed on (McKinsey).</li>
+            <li><b>+25%</b> sprint velocity and <b>−20–25%</b> time-to-market, leading a team of <b>12</b> (Codewell).</li>
+            <li><b>+30–35%</b> engagement on Lenovo's Europe-wide sales portal (Fox Hunter).</li>
+            <li><b>~90%</b> of marketing materials worldwide used our new photo shoots (Hudson).</li>
+            <li><b>3 months early:</b> a national textbook, at 20.</li>
           </ul>`
   },
   {
     color:"#0A7F2E",
     num:"05", kicker:"Flagship case · McKinsey",
-    title:"The developers weren't slow — the brief was broken.",
-    sub:"A knowledge platform connecting consultants with knowledge experts · my first McKinsey project, before AI was a thing.",
+    title:"The developers were not slow. The brief was broken.",
+    sub:"Expert network on ServiceNow, connecting thousands of consultants with ~200 experts in 20+ teams. My first McKinsey project, before AI was a thing.",
     cmyk:"C84 M22 Y100 K8", rgb:"R10 G127 B46",
-    body:`<p><b>The pain:</b> partners burned days routing requests to the wrong knowledge teams; experts burned hours re-preparing the same generic info. The PM blamed the developers for slow delivery.</p>
-          <p><b>What I actually found:</b> the developers weren't the problem — the project was. Sprint goals kept changing mid-sprint, and work reached engineers unclear: no research, no testing with stakeholders, and badly written JIRA stories. So I stopped just fixing bugs and rebuilt how the work ran: I brought in a data analyst to add automation that suggested the right team, ran stakeholder calls where we solved problems together, and shared plans openly so everyone could see the reason behind them.</p>
-          <p>I ran <b>1:1s with every developer and tester</b> to make sure each JIRA story was genuinely understood, and I sat in on the <b>user testing</b> myself — so the brief that reached engineering was clear, complete, and validated.</p>
-          <p><b>What changed:</b> developers started owning their work, bugs dropped, more features delivered per sprint, and the team's mood lifted. Then the numbers followed:</p>
+    body:`<p><b>The pain:</b> partners lost days sending requests to the wrong expert team, and experts lost hours preparing the same generic info again and again. The PM blamed the developers for slow delivery.</p>
+          <p><b>What I found:</b> the developers were fine. The project was the problem. Sprint goals changed in the middle of the sprint, and work reached engineers unclear: no research, no testing with stakeholders, badly written Jira stories. So I stopped only fixing bugs and rebuilt how the work ran. I brought in a data analyst to add automation that suggests the right team, ran stakeholder calls where we solved problems together, and shared plans openly so everybody could see the reason behind them.</p>
+          <p>I did <b>1:1s with every developer and tester</b> to make sure each Jira story was really understood, and I sat in the <b>user testing</b> myself. So what reached engineering was clear, complete and tested.</p>
+          <p><b>What changed:</b> developers started owning their work, bugs dropped, more features per sprint, and the mood in the team got better. Then the numbers came:</p>
           <ul>
-            <li>Partner wait for the right team's report: <b>1 week → 3 days</b>.</li>
-            <li><b>+50%</b> correct knowledge-team match on the first try.</li>
-            <li><b>−40%</b> time lost to re-assignment, via redesigned workflows.</li>
-            <li>Redesigned the experts' case-management back-end (from Excel to a real tool) and the front-end UI — all built on the <b>ServiceNow platform</b> — but the thing that actually worked was the <b>workflow redesign</b>, <b>clear communication to users</b> and <b>transparency with stakeholders</b>.</li>
+            <li>Wait for the right expert team: <b>1 week → 3 days</b>.</li>
+            <li>Shared categories, tags and naming rules agreed by <b>20+ teams</b>, plus profiles for people working in several areas.</li>
+            <li>Redesigned the experts' back-end (from Excel to a real case tool) and the front-end, all on <b>ServiceNow</b>. But what really worked was the <b>workflow redesign</b>, <b>clear communication to users</b> and <b>transparency with stakeholders</b>.</li>
           </ul>
-          <p>I drove the adoption — knowledge-library articles, release-note newsletters, and a Slack channel for fast troubleshooting. Building it was half the job; getting people to trust and use it was the other half.</p>`,
-    samplesHead:"Research Insights — research · planning · back-end · front-end · alignment · adoption",
-    samplesNote:"Click any image to enlarge, then use the arrows to browse. Research Insights — built on the ServiceNow platform.",
+          <p>I also drove the adoption: knowledge-library articles, release-note newsletters and a Slack channel for quick troubleshooting. Building it was half of the job. Getting people to trust it and use it was the other half.</p>`,
+    samplesHead:"Research Insights · research, planning, back-end, front-end, alignment, adoption",
+    samplesNote:"Click any image to enlarge, then use the arrows to browse. Research Insights, built on the ServiceNow platform.",
     samples:[
-      {cat:"Research", src:"work/ri-research-roles.png", cap:"Who uses the platform, and how — from persona to authentication to the right role-based view (dispatcher vs. team manager)."},
-      {cat:"Planning", src:"work/ri-planning-workflow.png", cap:"The full request lifecycle — every role, action and status mapped before anything was designed."},
-      {cat:"Planning", src:"work/ri-planning-validation.png", cap:"Charge-code validation — every valid and exception state worked out up front."},
-      {cat:"Back-end", src:"work/ri-backend-dashboard.png", cap:"The knowledge-team back-end on ServiceNow — the dashboard that replaced spreadsheets."},
-      {cat:"Front-end", src:"work/ri-frontend-form.png", cap:"The request form — inputs prioritised as mandatory, essential and optional."},
-      {cat:"Front-end", src:"work/ri-frontend-portal.png", cap:"The requestor's portal — a searchable, filterable list of every request."},
-      {cat:"Stakeholder alignment", src:"work/ri-stakeholders.png", cap:"Each request tied to the live engagement team, so the right stakeholders are aligned from the start."},
-      {cat:"User adoption", src:"work/ri-adoption-mobile.png", cap:"A responsive, mobile-friendly view to drive adoption across teams."}
+      {cat:"Research", src:"work/ri-research-roles.png", cap:"Who uses the platform and how: from persona to login to the right role-based view (dispatcher vs. team manager)."},
+      {cat:"Planning", src:"work/ri-planning-workflow.png", cap:"The full request lifecycle: every role, action and status mapped before anything was designed."},
+      {cat:"Planning", src:"work/ri-planning-validation.png", cap:"Charge-code validation: every valid and exception state worked out up front."},
+      {cat:"Back-end", src:"work/ri-backend-dashboard.png", cap:"The experts' back-end on ServiceNow: the dashboard that replaced spreadsheets."},
+      {cat:"Front-end", src:"work/ri-frontend-form.png", cap:"The request form: inputs sorted into mandatory, essential and optional."},
+      {cat:"Front-end", src:"work/ri-frontend-portal.png", cap:"The requestor's portal: a searchable, filterable list of every request."},
+      {cat:"Stakeholder alignment", src:"work/ri-stakeholders.png", cap:"Each request linked to the live engagement team, so the right stakeholders are aligned from the start."},
+      {cat:"User adoption", src:"work/ri-adoption-mobile.png", cap:"Responsive, mobile-friendly view to help adoption across teams."}
     ]
   },
   {
+    color:"#8A1538",
+    num:"06", kicker:"Change case · McKinsey",
+    title:"Nobody adopts a closed box.",
+    sub:"Firm-wide software catalogue, rolled out in waves to tens of thousands of people.",
+    cmyk:"C30 M100 Y60 K25", rgb:"R138 G21 B56",
+    body:`<p><b>The pain:</b> people installed software on their own, because the official way was a closed box. You sent a request and waited, with no idea where it was or why.</p>
+          <p><b>What I did:</b> mapped the full journey, from the first request to approval, ownership and support. Then we opened the box. People could see every step, the status of their request, alternatives, and how many colleagues were waiting for the same tool. And they could talk to a real person and build a business case for their team.</p>
+          <p>I set clear software owners, so the catalogue keeps growing after launch. Added role-based sets, so people see first the tools their role needs. Wrote the user and IT support documentation and the launch communication, and trained teams before each rollout wave.</p>
+          <p><b>What changed:</b> about <b>80% fewer unapproved installs</b>, and a process people trust enough to use.</p>`
+  },
+  {
     color:"#E8E0CE", dark:true,
-    num:"06", kicker:"Origin story",
+    num:"07", kicker:"Origin story",
     title:"At 20, with 100,000 kids waiting.",
-    sub:"A primary-school textbook for the Slovak Ministry of Education. No boss — I was the freelancer.",
+    sub:"A primary-school textbook for the Slovak Ministry of Education. No boss, I was the freelancer.",
     cmyk:"C8 M10 Y20 K0", rgb:"R232 G224 B206",
-    body:`<p>If September slipped, <b>~2,000 schools — around 100,000 children</b> — would start the year without their book. My stakeholders were the publisher and the Ministry, directly. I was twenty, and I'd been recommended for one reason: the artist they'd chosen said I was a hard worker.</p>
-          <p><b>The thing that nearly sank it:</b> the writers and artist were delivering too slowly, and I was wasting days trying to cram finished artwork into whatever space was left, resizing it, losing text. So I flipped the process: I built the <b>skeleton of the book first</b> — the structure — and let everyone fill into it. Writers wrote to the space; the artist made art to fit the page. I even wrote <b>Photoshop actions to batch-process the scanned artwork</b> into print-ready files, so the repetitive work ran itself.</p>
-          <p>Given a year, I had the printed book on the shelf in <b>nine months.</b> I didn't know the words "design system" or "wireframe" yet — but that structure-first instinct is the exact move I've made on every project since.</p>`
+    body:`<p>If September slipped, <b>~2,000 schools, around 100,000 children,</b> would start the year without their book. My stakeholders were the publisher and the Ministry, directly. I was twenty, and I got recommended for one reason: the artist they chose said I'm a hard worker.</p>
+          <p><b>What nearly sank it:</b> the writers and the artist delivered too slowly, and I was losing days trying to fit finished artwork into whatever space was left, resizing it, losing text. So I turned the process around. I built the <b>skeleton of the book first</b> and let everybody fill into it. Writers wrote to the space, the artist painted to fit the page. I even wrote <b>Photoshop actions to batch-process the scanned artwork</b> into print-ready files, so the repetitive work ran by itself.</p>
+          <p>They gave me a year. The printed book was on the shelf in <b>nine months.</b> I didn't know the words "design system" or "wireframe" yet, but this structure-first instinct is the same move I made on every project since.</p>`
   },
   {
     color:"#6B35D6",
-    num:"07", kicker:"Corporate · the pattern",
-    title:"I improve how the whole team works — not just the design.",
-    sub:"Hudson · Barclays · McKinsey",
+    num:"08", kicker:"Corporate · the pattern",
+    title:"Usually the design is not the problem. The way the team works is.",
+    sub:"Hudson · McKinsey",
     cmyk:"C68 M82 Y0 K0", rgb:"R107 G53 B214",
-    body:`<p>In large organisations the design is rarely the real bottleneck — the way the team works is. So that's what I fix: the rules, the templates, the workflows and the communication that everyone downstream depends on.</p>
+    body:`<p>In big organisations I fix what everybody downstream depends on: the rules, the templates, the workflows and the communication.</p>
           <ul>
-            <li><b>Hudson</b> — built global brand rules + template libraries → production time <b>−20%</b>, regional inconsistencies <b>−30–35%</b>.</li>
-            <li><b>Barclays / banking</b> — enterprise-scale delivery for a major London financial institution.</li>
-            <li><b>McKinsey</b> — redesigned how work reached engineering → faster routing, fewer bugs, happier teams (Card 05).</li>
+            <li><b>Hudson.</b> There were no real brand rules when I came. I led the rebrand, wrote the global brand guidelines and built one image library for Prague, Asia-Pacific and London. Team of <b>3</b> and <b>5</b> external agencies. New shoots ended up in about <b>90%</b> of marketing materials worldwide.</li>
+            <li><b>McKinsey.</b> Moved case work out of Outlook into ServiceNow across several teams, and helped connect ServiceNow and Salesforce based on business priorities, so teams stopped doing the same work twice.</li>
+            <li><b>McKinsey.</b> Every meeting ends with a clear who, what and when. Sounds simple. Most meetings don't do it.</li>
           </ul>
-          <p>Same move every time: improve the system, and the whole team gets faster — not just me.</p>`
+          <p>Same move every time: improve the system, and the whole team gets faster.</p>`
   },
   {
     color:"#FFC400", dark:true,
-    num:"08", kicker:"Agency · the pattern",
+    num:"09", kicker:"Agency · the pattern",
     title:"One person, every hat.",
     sub:"Fox Hunter · Codewell",
     cmyk:"C0 M22 Y100 K0", rgb:"R255 G196 B0",
-    body:`<p>In agencies I was never just "the designer." I was PM, scrum master, researcher, designer, account manager, hiring manager and coach — running stakeholder management, and performance and compensation reviews — often all at once. And I built the ways of working that actually let the team deliver.</p>
+    body:`<p>In agencies I was never only "the designer". I was PM, Scrum Master, researcher, designer, account manager, hiring manager and coach, often all in the same week. And I built the ways of working that let the team deliver.</p>
           <ul>
-            <li><b>Codewell</b> — PM + scrum master + researcher + designer simultaneously; led a cross-functional team of <b>15</b> → time-to-market <b>−20–25%</b>.</li>
-            <li><b>Fox Hunter</b> — led delivery for Lenovo, Philips, IBM &amp; Vitana → adoption/engagement <b>+30–35%</b>.</li>
-            <li><b>Throughout</b> — hired, built teams, coached juniors, and owned the client &amp; stakeholder relationships end to end.</li>
+            <li><b>Codewell.</b> Product owner, Scrum Master, delivery and design in one role. Led a team of <b>12</b> and owned hiring, reviews and bonuses. Testers and analysts started writing acceptance criteria during development, so work shipped in one sprint instead of three. Velocity <b>+25%</b>, time-to-market <b>−20–25%</b>.</li>
+            <li><b>eMyto, Slovak government toll app.</b> For drivers with old phones, in a hurry, with big fingers. Big readable text, simple steps, clear labels on every button.</li>
+            <li><b>Fox Hunter.</b> Owned Lenovo's Europe-wide sales portal from research to launch, built to work even in warehouses with no signal. Rolled out region by region, engagement <b>+30–35%</b>.</li>
           </ul>`,
-    samplesHead:"Selected work — agency projects",
+    samplesHead:"Selected work · agency projects",
     samplesNote:"Click any image to enlarge, then use the arrows to browse.",
     samples:[
       {cat:"Codewell", src:"work/codewell-emyto.png", cap:"eMyto mobile app for the Slovak government."},
@@ -470,51 +481,53 @@ const CARDS = [
   },
   {
     color:"#07273D",
-    num:"09", kicker:"How I work",
-    title:"Structure first. Automate the repetitive work. Align the people.",
-    sub:"The same method, whether it's a textbook or an enterprise platform.",
+    num:"10", kicker:"How I work",
+    title:"Structure first, then everything else gets easier.",
+    sub:"Same method for a textbook or for a platform used by the whole firm.",
     cmyk:"C90 M70 Y45 K55", rgb:"R7 G39 B61",
     body:`<ul>
-            <li><b>Structure first.</b> I build the skeleton before the surface — the system, the workflow, the information architecture — so everything that follows has a place. (It's how I delivered a textbook at 20, and how I redesign platforms now.)</li>
-            <li><b>Automate the repetitive work.</b> It should run itself. From Photoshop actions to template libraries to workflow automation, I take the boring repetitive work off people so they can spend their time where it counts.</li>
-            <li><b>Align the people.</b> No tool fixes how people behave or how motivated they are — honest research, clear communication and solving problems together do. That's usually the real work.</li>
+            <li><b>Structure first.</b> I build the skeleton before the surface: the system, the workflow, the information architecture. Then everything after has its place. That's how I did the textbook at 20, and how I redesign platforms now.</li>
+            <li><b>Let the boring work run by itself.</b> From Photoshop actions to template libraries to workflow automation. People should spend their time where it counts.</li>
+            <li><b>Use AI where it really helps.</b> At McKinsey I moved our team from drawing every screen in Figma to building pages with AI prompts. I connected Cursor to our component and brand libraries, so AI reused what we already had, and trained designers, researchers, PMs and tech leads across the firm to work this way.</li>
+            <li><b>Align the people.</b> Honest research, clear communication, solving problems together. That's usually the real work.</li>
           </ul>`
   },
   {
     color:"#00A9E0", dark:true,
-    num:"10", kicker:"Ways to work with me",
+    num:"11", kicker:"Ways to work with me",
     title:"Pick the shape that fits.",
-    sub:"Same person, different sized problems.",
+    sub:"Same person, different size of problem.",
     cmyk:"C75 M15 Y0 K0", rgb:"R0 G169 B224",
-    body:`<p>I'm a bit of a chameleon — I adapt to what the company and the team actually need, instead of chasing an exact job title. But the way I work never changes: structure first, automate the repetitive, align the people.</p>
+    body:`<p>I'm a bit of a chameleon. I adapt to what the company and the team need, more than chasing an exact job title. The way I work stays the same.</p>
           <ul>
-            <li><b>Lead product design end to end</b> — research, strategy and delivery on complex enterprise work (and the product-manager work when it's missing).</li>
-            <li><b>Fix a broken workflow, process or service</b> — find what's really wrong (usually people, not tools) and sort it out. This is service design.</li>
-            <li><b>Build and manage a design team</b> — hire, mentor, set the standard.</li>
-            <li><b>Advisory / fractional</b> — drop in where you need the experience, not a full-time hire.</li>
+            <li><b>Lead service and product design end to end.</b> Research, strategy and delivery on complex work, plus the product manager part when it's missing.</li>
+            <li><b>Fix a broken workflow, process or service.</b> Find what's really wrong (mostly people, rarely tools) and sort it out.</li>
+            <li><b>Lead change and adoption.</b> Roll out new tools and processes so people really use them: customer journeys, training, communication, clear ownership.</li>
+            <li><b>Build and manage a design team.</b> Hire, mentor, set the standard.</li>
+            <li><b>Advisory or fractional.</b> When you need the experience, but not a full-time hire.</li>
           </ul>`
   },
   {
     color:"#FF06B5",
-    num:"11", kicker:"What people say",
+    num:"12", kicker:"What people say",
     title:"“I would hire her again.”",
-    sub:"A McKinsey stakeholder, a developer on my team, a client, and the manager I reported to — in their words.",
+    sub:"A McKinsey stakeholder, a developer from my team, a client and my manager, in their words.",
     cmyk:"C0 M96 Y0 K0", rgb:"R255 G6 B181",
-    body:`<p>“Lesia has been instrumental in researching and designing our new risk portal, aligning many stakeholders to migrate it from Drupal to ServiceNow. She is thoughtful, collaborative and an excellent framer — she does the research, builds a holistic view, and knows how to guide teams to the right answer while still offering options.”<br><b>— Senior Manager, Enterprise Risk (project stakeholder) · McKinsey &amp; Company</b></p>
-          <p>“We worked with Lesia on several projects, mostly mobile apps. As a designer she created modern designs tailored to each app, with a positive response from customers. As a project manager she set good rules, was always open to discussion, and created ideal conditions to finish on time.”<br><b>— Software Developer (reported to Lesia) · Codewell, Bratislava</b></p>
-          <p>“Lesia was a great partner in creating brand elements for three brands — brochures, flyers, newsletters, webpages, stylebooks, anything we wished for. Tight deadlines or a wide range of feedback are no problem for her. She manages her projects with a lot of energy and creativity. A pleasure to work with.”<br><b>— Marketing &amp; Communications Manager · (Lesia's client) · Amsterdam</b></p>
-          <p>“We consolidated much of Hudson's brand design function into a shared resource team in Prague, and Lesia was a foundational member — serving internal clients all over the world, from Asia to London. What impressed me most was her dedication to getting the job done, tactically and creatively, while keeping brand strategy firmly in mind. She has the potential to grow into a strong brand design manager. I would hire her again.”<br><b>— Senior Vice President, Design &amp; Marketing (managed Lesia) · Hudson, Chicago</b></p>`
+    body:`<p>“Lesia has been instrumental in researching and designing our new risk portal, aligning many stakeholders to migrate it from Drupal to ServiceNow. She is thoughtful, collaborative and an excellent framer — she does the research, builds a holistic view, and knows how to guide teams to the right answer while still offering options.”<br><b>Senior Manager, Enterprise Risk (project stakeholder) · McKinsey &amp; Company</b></p>
+          <p>“We worked with Lesia on several projects, mostly mobile apps. As a designer she created modern designs tailored to each app, with a positive response from customers. As a project manager she set good rules, was always open to discussion, and created ideal conditions to finish on time.”<br><b>Software Developer (reported to Lesia) · Codewell, Bratislava</b></p>
+          <p>“Lesia was a great partner in creating brand elements for three brands — brochures, flyers, newsletters, webpages, stylebooks, anything we wished for. Tight deadlines or a wide range of feedback are no problem for her. She manages her projects with a lot of energy and creativity. A pleasure to work with.”<br><b>Marketing &amp; Communications Manager · (Lesia's client) · Amsterdam</b></p>
+          <p>“We consolidated much of Hudson's brand design function into a shared resource team in Prague, and Lesia was a foundational member — serving internal clients all over the world, from Asia to London. What impressed me most was her dedication to getting the job done, tactically and creatively, while keeping brand strategy firmly in mind. She has the potential to grow into a strong brand design manager. I would hire her again.”<br><b>Senior Vice President, Design &amp; Marketing (managed Lesia) · Hudson, Chicago</b></p>`
   },
   {
     color:"#111014",
-    num:"12", kicker:"The human",
+    num:"13", kicker:"The human",
     title:"Paintbrush in hand before I could speak.",
-    sub:"Born in Kyiv into two generations of painters. Raised in galleries — and in my father's print house.",
+    sub:"Born in Kyiv into two generations of painters. Grew up in galleries, and in my father's print house.",
     cmyk:"C0 M0 Y0 K100", rgb:"R17 G16 B20",
-    body:`<p>Print taught me there's no "undo" — you get it right the first time. So I chose computers, honestly, for the Ctrl+Z. I've lived in both worlds ever since: the discipline of print, the freedom of the screen.</p>
-          <p>I watch crime documentaries to solve the case before the detective does — which is more or less how I work. I read the room, see the real person behind the title, and I'll give you honest feedback whether or not you asked. <b>No bullshit.</b> I can't fake enthusiasm and I can't hide it either — so you always know where you stand with me.</p>
-          <p>Off the clock: gardening, and interior design that's actually <i>functional</i>, not just for looks. Slovak &amp; Russian native, English fluent, Ukrainian conversational.</p>
-          <p>My favourite line, and how I actually live: <b>Design your life to live and love it.</b> It's all in our hands.</p>
+    body:`<p>Print taught me there is no "undo", you get it right the first time. So honestly, I chose computers for the Ctrl+Z. Since then I live in both worlds: the discipline of print, the freedom of the screen.</p>
+          <p>I watch crime documentaries to solve the case before the detective does, and that's more or less how I work. I read the room, I see the real person behind the title, and I give honest feedback, asked or not. <b>No sugar-coating.</b> I can't fake enthusiasm and I can't hide it either, so you always know where you stand with me.</p>
+          <p>Off the clock: gardening, and interior design that is functional, not only pretty. Slovak and Russian native, English fluent, Ukrainian conversational.</p>
+          <p>My favourite line, and how I really live: <b>Design your life to live and love it.</b> It's all in our hands.</p>
           <p><b>Prague · </b><a href="https://www.linkedin.com/in/lesiabilo/">linkedin.com/in/lesiabilo</a></p>`
   }
 ];
@@ -528,7 +541,7 @@ function sampleGallery(arr, head, note){
     <h3 class="samples-h">${head || 'Selected work'}</h3>
     <div class="samples-grid">
       ${arr.map(s=>`<figure class="sample">
-        <button type="button" class="sample-btn" data-src="${s.src}" data-cap="${s.cat} — ${s.cap}" aria-label="Enlarge ${s.cat} sample">
+        <button type="button" class="sample-btn" data-src="${s.src}" data-cap="${s.cat}: ${s.cap}" aria-label="Enlarge ${s.cat} sample">
           <img src="${s.src}" alt="${s.cat}: ${s.cap}" loading="lazy">
         </button>
         <figcaption><b>${s.cat}.</b> ${s.cap}</figcaption>
